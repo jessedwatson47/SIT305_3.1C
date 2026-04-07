@@ -50,7 +50,7 @@ public class QuizActivity extends AppCompatActivity {
 
     public String[] qDescs = {
             "Who is the GOAT?",
-            "What code changes the background colour?",
+            "What CSS property changes the background colour?",
             "Which model is the best?",
             "What is 2+2?",
             "Which animal is the best?",
@@ -58,7 +58,7 @@ public class QuizActivity extends AppCompatActivity {
 
     public String[][] answers = {
             {"LeBron James", "Michael Jordan", "Kobe Bryant"},
-            {"bg-color: xxx", "color: xxx", "background: xxx"},
+            {"background-color: xxx", "color: xxx", "background: xxx"},
             {"Gemini", "ChatGPT", "Claude"},
             {"5", "4", "2"},
             {"Dog", "Cat", "Lion"}
